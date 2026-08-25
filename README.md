@@ -286,7 +286,7 @@ $ # install REANA client
 $ pip install reana-client
 $ # connect to some REANA cloud instance
 $ export REANA_SERVER_URL=https://reana.cern.ch/
-$ export REANA_ACCESS_TOKEN=XXXXXXX
+$ reana-client login
 $ # create new workflow
 $ reana-client create -n my-analysis
 $ export REANA_WORKON=my-analysis
